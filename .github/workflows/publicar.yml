@@ -23,6 +23,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main # lê sempre o calendário mais novo; evita publicar duas vezes quando há execuções na fila
 
       - uses: actions/setup-node@v4
         with:
