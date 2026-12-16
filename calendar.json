@@ -161,6 +161,19 @@
       "error": null
     },
     {
+      "id": "2026-12-25-estatico-natal",
+      "type": "image",
+      "status": "aguardando_aprovacao",
+      "scheduled_at": "2026-12-25T10:00:00-03:00",
+      "media": [
+        "images/post-15-natal.jpg"
+      ],
+      "on_screen_text": "Feliz Natal",
+      "caption": "Feliz Natal!\n\nObrigado a cada cliente, parceiro e seguidor que confiou na Duarte Labs este ano. Que o seu Natal seja de paz, mesa cheia e descanso de verdade.\n\nA gente volta com dicas práticas de vendas em breve.\n\n#natal #feliznatal #duartelabs #crmparapequenaempresa #vendas",
+      "notes": "Aguardando aprovação do Weverson. Para publicar, trocar status para aprovado.",
+      "error": null
+    },
+    {
       "id": "2026-12-26-carrossel-pronta-para-ia",
       "type": "carousel",
       "status": "aprovado",
@@ -204,6 +217,19 @@
       "on_screen_text": "Reel 4: lembrete de reunião",
       "caption": "Marcou reunião e o cliente não apareceu? Muitas vezes ele só esqueceu. Em 10 minutos você prepara o conserto.\n\nPense no dentista: ele liga no dia anterior porque sabe que a vida do paciente é corrida. Você pode fazer o mesmo com a sua agenda.\n\nCopie e use hoje:\n1. Ao marcar: \"Oi, [nome]! Reunião confirmada para [dia] às [hora]. Qualquer imprevisto me avisa aqui.\"\n2. 1 dia antes: \"Amanhã às [hora] a gente se fala. Posso confirmar? Se precisar remarcar, é só dizer.\"\n3. 1 hora antes: \"Daqui a 1 hora a gente se encontra. Aqui está o link ou endereço.\"\n\nMande os 3 por uma semana e compare quantos clientes aparecem.\n\nSalve este post para copiar os modelos.\n\nEntre em contato e descubra como posso ajudar a escalar o seu negócio. Link na bio.\n\n#vendas #agendamento #atendimentoaocliente #crmparapequenaempresa #automacaodevendas",
       "notes": "Aprovado pelo Weverson em 15/12/2026; calendário reorganizado a partir do dia 17.",
+      "error": null
+    },
+    {
+      "id": "2026-12-31-estatico-ano-novo",
+      "type": "image",
+      "status": "aguardando_aprovacao",
+      "scheduled_at": "2026-12-31T10:00:00-03:00",
+      "media": [
+        "images/post-16-ano-novo.jpg"
+      ],
+      "on_screen_text": "Feliz 2027",
+      "caption": "Feliz 2027!\n\nQue as suas vendas tenham caminho, dono e prazo. Cada cliente com ficha, cada conversa com retorno.\n\nE você, qual é a meta de vendas para o próximo ano? Conta aqui nos comentários.\n\n#anonovo #2027 #vendas #crmparapequenaempresa #duartelabs",
+      "notes": "Aguardando aprovação do Weverson. Para publicar, trocar status para aprovado.",
       "error": null
     },
     {
