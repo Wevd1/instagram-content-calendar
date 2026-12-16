@@ -72,6 +72,19 @@
       "error": null,
       "ig_media_id": "18132644182886549",
       "published_at": "2026-12-01T16:38:40.338Z"
+    },
+    {
+      "id": "2026-12-14-estatico-21-por-cento",
+      "type": "image",
+      "status": "aprovado",
+      "scheduled_at": "2026-12-15T21:40:00-03:00",
+      "media": [
+        "images/post-07-21-por-cento.jpg"
+      ],
+      "on_screen_text": "Só 21% sabem dizer quando uma venda veio da IA",
+      "caption": "Só 21% sabem dizer quando uma venda veio da IA. E na sua empresa, você sabe de onde vêm as vendas?\n\nÉ como pescar com várias iscas e nunca anotar em qual o peixe mordeu: você segue gastando com todas.\n\nFaça agora, em 10 minutos, o seu caderno de origem:\n• Pegue as últimas 10 vendas.\n• Ao lado de cada uma, escreva de onde o cliente veio (indicação, Instagram, WhatsApp, Google, IA...).\n• Conte: qual origem apareceu mais?\n\nA partir de hoje, pergunte \"como você nos achou?\" em todo atendimento e anote.\n\nSalve este post para fazer o exercício com calma.\n\nEntre em contato e descubra como posso ajudar a escalar o seu negócio. Link na bio.\n\n#vendas #automacaodevendas #inteligenciaartificial #crmparapequenaempresa #kommo",
+      "notes": "Estático do dia 14/12, publicado na noite de 15/12 por pedido do Weverson (prazo de aprovação passou).",
+      "error": null
     }
   ]
 }
