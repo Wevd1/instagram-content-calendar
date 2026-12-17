@@ -91,7 +91,7 @@
     {
       "id": "2026-12-17-reel-02-primeira-resposta",
       "type": "reel",
-      "status": "aprovado",
+      "status": "publicado",
       "scheduled_at": "2026-12-17T10:00:00-03:00",
       "media": [
         "images/reel-02-primeira-resposta.mp4"
@@ -99,7 +99,9 @@
       "on_screen_text": "Reel 2: responder em até 10 minutos",
       "caption": "Cliente mandou mensagem e ficou sem resposta? Em 10 minutos você arruma isso.\n\nSó 12 em cada 100 empresas respondem o cliente em até 10 minutos. É como abrir a porta da loja e deixar a pessoa esperando na calçada: ela não fica, ela entra na loja do lado.\n\nFaça agora, no WhatsApp Business (é grátis):\n1. Abra Ferramentas comerciais (em Configurações, ou nos 3 pontinhos no Android).\n2. Toque em Mensagem de saudação e ligue \"Enviar mensagem de saudação\".\n3. Toque no lápis, escreva \"Oi! Aqui é a [empresa]. Já recebi a sua mensagem e te respondo em até 10 minutos.\" e salve.\n\nDepois mande uma mensagem de outro número para testar. E escolha quem olha o celular da empresa em cada horário: a mensagem avisa o cliente, mas quem responde ainda é você.\n\nSalve este post para fazer com calma.\n\nEntre em contato e descubra como posso ajudar a escalar o seu negócio. Link na bio.\n\n#atendimentoaocliente #vendas #whatsappbusiness #crmparapequenaempresa #automacaodevendas",
       "notes": "Aprovado pelo Weverson em 15/12/2026; calendário reorganizado a partir do dia 17.",
-      "error": null
+      "error": null,
+      "ig_media_id": "17981130668935206",
+      "published_at": "2026-12-17T15:36:07.313Z"
     },
     {
       "id": "2026-12-19-carrossel-laboratorio-de-vendas",
