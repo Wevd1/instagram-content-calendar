@@ -106,7 +106,7 @@
     {
       "id": "2026-12-19-carrossel-laboratorio-de-vendas",
       "type": "carousel",
-      "status": "aprovado",
+      "status": "publicado",
       "scheduled_at": "2026-12-19T10:00:00-03:00",
       "media": [
         "images/post-10-slide-01.jpg",
@@ -121,7 +121,9 @@
       "on_screen_text": "Carrossel: o laboratório de vendas",
       "caption": "Por que \"Labs\"? Porque vender também se testa. Monte o seu mini-laboratório em 7 dias.\n\nNo laboratório, ninguém muda dez coisas de uma vez. Muda uma e mede.\n\nFaça assim:\n1. Escolha uma trava (exemplo: demora para responder o orçamento).\n2. Escreva como está hoje, com um número simples (exemplo: quantos orçamentos respondidos no mesmo dia).\n3. Mude só essa coisa por 7 dias.\n4. Compare o número e anote o que deu certo.\n\nO que funcionou vira regra da equipe. O que não funcionou, você descarta sem prejuízo.\n\nSalve este post e comece pela sua trava.\n\nEntre em contato e descubra como posso ajudar a escalar o seu negócio. Link na bio.\n\n#automacaodevendas #gestaocomercial #crmparapequenaempresa #vendas #kommo",
       "notes": "Aprovado pelo Weverson em 15/12/2026; calendário reorganizado a partir do dia 17.",
-      "error": null
+      "error": null,
+      "ig_media_id": "17981572569160811",
+      "published_at": "2026-12-19T14:06:23.428Z"
     },
     {
       "id": "2026-12-21-estatico-vendas-em-andamento",
