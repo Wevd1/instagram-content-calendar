@@ -165,14 +165,14 @@
     {
       "id": "2026-12-25-estatico-natal",
       "type": "image",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "scheduled_at": "2026-12-25T10:00:00-03:00",
       "media": [
         "images/post-15-natal.jpg"
       ],
       "on_screen_text": "Feliz Natal",
       "caption": "Feliz Natal!\n\nObrigado a cada cliente, parceiro e seguidor que confiou na Duarte Labs este ano. Que o seu Natal seja de paz, mesa cheia e descanso de verdade.\n\nA gente volta com dicas práticas de vendas em breve.\n\n#natal #feliznatal #duartelabs #crmparapequenaempresa #vendas",
-      "notes": "Aguardando aprovação do Weverson. Para publicar, trocar status para aprovado.",
+      "notes": "Aprovado pelo Weverson em 19/12/2026 (arte com pinheiro).",
       "error": null
     },
     {
