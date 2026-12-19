@@ -224,14 +224,14 @@
     {
       "id": "2026-12-31-estatico-ano-novo",
       "type": "image",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "scheduled_at": "2026-12-31T10:00:00-03:00",
       "media": [
         "images/post-16-ano-novo.jpg"
       ],
       "on_screen_text": "Feliz 2027",
       "caption": "Feliz 2027!\n\nQue as suas vendas tenham caminho, dono e prazo. Cada cliente com ficha, cada conversa com retorno.\n\nE você, qual é a meta de vendas para o próximo ano? Conta aqui nos comentários.\n\n#anonovo #2027 #vendas #crmparapequenaempresa #duartelabs",
-      "notes": "Aguardando aprovação do Weverson. Para publicar, trocar status para aprovado.",
+      "notes": "Aprovado pelo Weverson em 19/12/2026.",
       "error": null
     },
     {
