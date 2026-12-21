@@ -128,7 +128,7 @@
     {
       "id": "2026-12-21-estatico-vendas-em-andamento",
       "type": "image",
-      "status": "aprovado",
+      "status": "publicado",
       "scheduled_at": "2026-12-21T10:00:00-03:00",
       "media": [
         "images/post-11-vendas-em-andamento.jpg"
@@ -136,7 +136,9 @@
       "on_screen_text": "Quantas vendas estão em andamento",
       "caption": "Quantas vendas estão em andamento na sua empresa agora? Responda sem olhar o celular.\n\nDirigir sem painel é assim: você até anda, mas não sabe a velocidade nem o combustível.\n\nTeste dos 60 segundos:\n• Marque 1 minuto no relógio.\n• Escreva o nome de todos os clientes que estão negociando agora.\n• Ao lado de cada um, escreva em que ponto está: pediu preço, recebeu orçamento, decidindo ou aguardando pagamento.\n\nEsqueceu alguém ou passou de 1 minuto? As vendas estão espalhadas, e é assim que ficam esquecidas.\n\nSalve este post e faça o teste hoje.\n\nEntre em contato e descubra como posso ajudar a escalar o seu negócio. Link na bio.\n\n#vendas #gestaocomercial #crmparapequenaempresa #funildevendas #kommo",
       "notes": "Aprovado pelo Weverson em 15/12/2026; calendário reorganizado a partir do dia 17.",
-      "error": null
+      "error": null,
+      "ig_media_id": "18107716052426158",
+      "published_at": "2026-12-21T17:29:52.905Z"
     },
     {
       "id": "2026-12-22-reel-01-caminho-do-cliente",
