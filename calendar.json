@@ -143,7 +143,7 @@
     {
       "id": "2026-12-22-reel-01-caminho-do-cliente",
       "type": "reel",
-      "status": "aprovado",
+      "status": "publicado",
       "scheduled_at": "2026-12-22T10:00:00-03:00",
       "media": [
         "images/reel-01-caminho-do-cliente.mp4"
@@ -151,7 +151,9 @@
       "on_screen_text": "Reel 1: o caminho do cliente",
       "caption": "Cliente que some no meio da venda quase sempre parou numa de 6 paradas. Você sabe em qual?\n\nPense numa viagem sem placas: o passageiro até chega, mas se perde em qualquer curva. A venda é igual. Todo cliente faz o mesmo caminho, e quase ninguém cuida das curvas.\n\nPegue um papel e faça agora (10 minutos):\n1. Escreva as 6 paradas: primeiro contato, conversa, orçamento, reunião marcada, reunião feita, fechou ou não fechou.\n2. Ao lado de cada uma, escreva quem cuida e em quanto tempo dá retorno.\n3. Pinte de vermelho a que você não está realizando. É por ali que o cliente está escapando.\n\nComece pela vermelha. Cuidar de uma parada já ajuda.\n\nSalve este post para fazer com calma.\n\nEntre em contato e descubra como posso ajudar a escalar o seu negócio. Link na bio.\n\n#vendas #atendimentoaocliente #crmparapequenaempresa #automacaodevendas #kommo",
       "notes": "Aprovado pelo Weverson em 15/12/2026; calendário reorganizado a partir do dia 17.",
-      "error": null
+      "error": null,
+      "ig_media_id": "18112348862623878",
+      "published_at": "2026-12-22T18:42:13.831Z"
     },
     {
       "id": "2026-12-24-reel-09-perguntas-antes-do-orcamento",
