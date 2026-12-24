@@ -158,7 +158,7 @@
     {
       "id": "2026-12-24-reel-09-perguntas-antes-do-orcamento",
       "type": "reel",
-      "status": "aprovado",
+      "status": "publicado",
       "scheduled_at": "2026-12-24T10:00:00-03:00",
       "media": [
         "images/reel-09-perguntas-antes-do-orcamento.mp4"
@@ -166,7 +166,9 @@
       "on_screen_text": "Reel 9: 3 perguntas antes do orçamento",
       "caption": "Cliente pediu o preço? Antes de mandar o orçamento, faça 3 perguntas.\n\nOrçamento sem perguntar é como jogar dardo com os olhos vendados: de vez em quando acerta, quase sempre erra. As 3 perguntas tiram a venda e mostram onde mirar.\n\nFaça agora (10 minutos):\n1. Escreva num cartão: \"O que você precisa resolver?\", \"Até quando precisa estar resolvido?\" e \"Quem mais participa da decisão?\"\n2. Use as 3 na próxima conversa, antes de falar de preço.\n3. Anote as respostas. Se faltar uma, ainda não é hora de mandar o orçamento.\n\nSalve este post para ter o cartão à mão.\n\nEntre em contato e descubra como posso ajudar a escalar o seu negócio. Link na bio.\n\n#vendas #atendimentoaocliente #orcamento #crmparapequenaempresa #automacaodevendas",
       "notes": "Aprovado pelo Weverson em 15/12/2026; calendário reorganizado a partir do dia 17.",
-      "error": null
+      "error": null,
+      "ig_media_id": "18130150564698620",
+      "published_at": "2026-12-24T16:45:18.839Z"
     },
     {
       "id": "2026-12-25-estatico-natal",
