@@ -210,7 +210,7 @@
     {
       "id": "2026-12-28-estatico-tarefa-repetida",
       "type": "image",
-      "status": "aprovado",
+      "status": "publicado",
       "scheduled_at": "2026-12-28T10:00:00-03:00",
       "media": [
         "images/post-13-tarefa-repetida.jpg"
@@ -218,7 +218,9 @@
       "on_screen_text": "Tarefa repetida",
       "caption": "Seu time perde horas com tarefas repetidas? Descubra quais em 10 minutos.\n\nÉ como lavar a louça à mão com a máquina parada ao lado.\n\nFaça a lista:\n• Anote por 1 dia toda tarefa que você ou o time fez mais de 3 vezes.\n• Marque as que seguem sempre os mesmos passos (enviar o mesmo orçamento, lembrar de cobrar, avisar que o pedido saiu).\n• Dê nota de 1 a 3 pelo tempo que cada uma toma. As de nota 3 são as primeiras candidatas à automação.\n\nSó automatize o que já tem passo a passo claro. Primeiro o processo, depois a automação.\n\nSalve este post e faça a lista hoje.\n\nEntre em contato e descubra como posso ajudar a escalar o seu negócio. Link na bio.\n\n#automacaodevendas #produtividade #crmparapequenaempresa #gestaocomercial #kommo",
       "notes": "Aprovado pelo Weverson em 15/12/2026; calendário reorganizado a partir do dia 17.",
-      "error": null
+      "error": null,
+      "ig_media_id": "18132731840483367",
+      "published_at": "2026-12-28T21:00:09.130Z"
     },
     {
       "id": "2026-12-29-reel-04-lembrete-de-reuniao",
